@@ -1,4 +1,4 @@
-﻿namespace Air_Ticket_Management
+﻿namespace Air_Ticket_Management___
 {
     partial class LoginPage
     {
@@ -80,6 +80,7 @@
             loginbtn.TabIndex = 4;
             loginbtn.Text = "Login";
             loginbtn.UseVisualStyleBackColor = true;
+            loginbtn.Click += loginbtn_Click;
             // 
             // signupLabel
             // 
@@ -91,6 +92,7 @@
             signupLabel.Size = new Size(231, 20);
             signupLabel.TabIndex = 5;
             signupLabel.Text = "Don't have an account?? SignUp";
+            signupLabel.Click += signupLabel_Click;
             // 
             // label3
             // 
@@ -116,7 +118,7 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "LoginPage";
-            StartPosition = FormStartPosition.CenterParent;
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Login Page";
             ResumeLayout(false);
             PerformLayout();

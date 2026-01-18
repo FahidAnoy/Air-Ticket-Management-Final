@@ -28,60 +28,37 @@
         /// </summary>
         private void InitializeComponent()
         {
-            flightManagementbtn = new Button();
-            ticketManagementbtn = new Button();
             promocodebtn = new Button();
             userManagementbtn = new Button();
-            button1 = new Button();
-            Flight = new Panel();
+            logoutbtn = new Button();
+            flightPanel = new Panel();
+            searchField = new TextBox();
+            flightlistgrid = new DataGridView();
+            label10 = new Label();
+            deletebtn = new Button();
+            updatebtn = new Button();
+            addbtn = new Button();
+            destinationcombo = new ComboBox();
+            sourcecombo = new ComboBox();
+            seatsField = new TextBox();
+            label9 = new Label();
             timePicker = new DateTimePicker();
             datePicker = new DateTimePicker();
             label7 = new Label();
             label6 = new Label();
+            priceField = new TextBox();
+            label8 = new Label();
             label5 = new Label();
             label4 = new Label();
             label3 = new Label();
             label2 = new Label();
             label1 = new Label();
-            label8 = new Label();
-            priceField = new TextBox();
-            seatsField = new TextBox();
-            label9 = new Label();
-            sourcecombo = new ComboBox();
-            destinationcombo = new ComboBox();
-            addbtn = new Button();
-            updatebtn = new Button();
-            deletebtn = new Button();
-            label10 = new Label();
-            flightlistgrid = new DataGridView();
-            searchField = new TextBox();
-            Flight.SuspendLayout();
+            refundbtn = new Button();
+            flightManagementbtn = new Button();
+            ticketManagementbtn = new Button();
+            flightPanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)flightlistgrid).BeginInit();
             SuspendLayout();
-            // 
-            // flightManagementbtn
-            // 
-            flightManagementbtn.BackColor = Color.Transparent;
-            flightManagementbtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
-            flightManagementbtn.ForeColor = Color.Black;
-            flightManagementbtn.Location = new Point(12, 120);
-            flightManagementbtn.Name = "flightManagementbtn";
-            flightManagementbtn.Size = new Size(218, 53);
-            flightManagementbtn.TabIndex = 10;
-            flightManagementbtn.Text = "Flight Management";
-            flightManagementbtn.UseVisualStyleBackColor = false;
-            // 
-            // ticketManagementbtn
-            // 
-            ticketManagementbtn.BackColor = Color.Transparent;
-            ticketManagementbtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
-            ticketManagementbtn.ForeColor = Color.Black;
-            ticketManagementbtn.Location = new Point(12, 179);
-            ticketManagementbtn.Name = "ticketManagementbtn";
-            ticketManagementbtn.Size = new Size(218, 53);
-            ticketManagementbtn.TabIndex = 11;
-            ticketManagementbtn.Text = "Ticket Management";
-            ticketManagementbtn.UseVisualStyleBackColor = false;
             // 
             // promocodebtn
             // 
@@ -100,51 +77,151 @@
             userManagementbtn.BackColor = Color.Transparent;
             userManagementbtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
             userManagementbtn.ForeColor = Color.Black;
-            userManagementbtn.Location = new Point(12, 297);
+            userManagementbtn.Location = new Point(12, 360);
             userManagementbtn.Name = "userManagementbtn";
             userManagementbtn.Size = new Size(218, 53);
             userManagementbtn.TabIndex = 13;
             userManagementbtn.Text = "User Management";
             userManagementbtn.UseVisualStyleBackColor = false;
             // 
-            // button1
+            // logoutbtn
             // 
-            button1.BackColor = Color.Transparent;
-            button1.Font = new Font("Calibri", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.Red;
-            button1.Location = new Point(12, 530);
-            button1.Name = "button1";
-            button1.Size = new Size(218, 53);
-            button1.TabIndex = 14;
-            button1.Text = "LOGOUT";
-            button1.UseVisualStyleBackColor = false;
+            logoutbtn.BackColor = Color.Transparent;
+            logoutbtn.Font = new Font("Calibri", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            logoutbtn.ForeColor = Color.Red;
+            logoutbtn.Location = new Point(12, 530);
+            logoutbtn.Name = "logoutbtn";
+            logoutbtn.Size = new Size(218, 53);
+            logoutbtn.TabIndex = 14;
+            logoutbtn.Text = "LOGOUT";
+            logoutbtn.UseVisualStyleBackColor = false;
+            logoutbtn.Click += logoutbtn_Click;
             // 
-            // Flight
+            // flightPanel
             // 
-            Flight.Controls.Add(searchField);
-            Flight.Controls.Add(flightlistgrid);
-            Flight.Controls.Add(label10);
-            Flight.Controls.Add(deletebtn);
-            Flight.Controls.Add(updatebtn);
-            Flight.Controls.Add(addbtn);
-            Flight.Controls.Add(destinationcombo);
-            Flight.Controls.Add(sourcecombo);
-            Flight.Controls.Add(seatsField);
-            Flight.Controls.Add(label9);
-            Flight.Controls.Add(timePicker);
-            Flight.Controls.Add(datePicker);
-            Flight.Controls.Add(label7);
-            Flight.Controls.Add(label6);
-            Flight.Controls.Add(priceField);
-            Flight.Controls.Add(label8);
-            Flight.Controls.Add(label5);
-            Flight.Controls.Add(label4);
-            Flight.Controls.Add(label3);
-            Flight.Controls.Add(label2);
-            Flight.Location = new Point(267, 103);
-            Flight.Name = "Flight";
-            Flight.Size = new Size(954, 558);
-            Flight.TabIndex = 15;
+            flightPanel.Controls.Add(searchField);
+            flightPanel.Controls.Add(flightlistgrid);
+            flightPanel.Controls.Add(label10);
+            flightPanel.Controls.Add(deletebtn);
+            flightPanel.Controls.Add(updatebtn);
+            flightPanel.Controls.Add(addbtn);
+            flightPanel.Controls.Add(destinationcombo);
+            flightPanel.Controls.Add(sourcecombo);
+            flightPanel.Controls.Add(seatsField);
+            flightPanel.Controls.Add(label9);
+            flightPanel.Controls.Add(timePicker);
+            flightPanel.Controls.Add(datePicker);
+            flightPanel.Controls.Add(label7);
+            flightPanel.Controls.Add(label6);
+            flightPanel.Controls.Add(priceField);
+            flightPanel.Controls.Add(label8);
+            flightPanel.Controls.Add(label5);
+            flightPanel.Controls.Add(label4);
+            flightPanel.Controls.Add(label3);
+            flightPanel.Controls.Add(label2);
+            flightPanel.Location = new Point(267, 103);
+            flightPanel.Name = "flightPanel";
+            flightPanel.Size = new Size(954, 558);
+            flightPanel.TabIndex = 15;
+            // 
+            // searchField
+            // 
+            searchField.Location = new Point(637, 28);
+            searchField.Name = "searchField";
+            searchField.PlaceholderText = "Search";
+            searchField.Size = new Size(295, 27);
+            searchField.TabIndex = 35;
+            // 
+            // flightlistgrid
+            // 
+            flightlistgrid.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            flightlistgrid.Location = new Point(411, 76);
+            flightlistgrid.Name = "flightlistgrid";
+            flightlistgrid.RowHeadersWidth = 51;
+            flightlistgrid.Size = new Size(521, 431);
+            flightlistgrid.TabIndex = 34;
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.BackColor = SystemColors.Control;
+            label10.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label10.ForeColor = Color.Black;
+            label10.Location = new Point(411, 17);
+            label10.Name = "label10";
+            label10.Size = new Size(146, 38);
+            label10.TabIndex = 33;
+            label10.Text = "Flight List";
+            // 
+            // deletebtn
+            // 
+            deletebtn.BackColor = Color.Transparent;
+            deletebtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
+            deletebtn.ForeColor = Color.Black;
+            deletebtn.Location = new Point(253, 470);
+            deletebtn.Name = "deletebtn";
+            deletebtn.Size = new Size(95, 37);
+            deletebtn.TabIndex = 32;
+            deletebtn.Text = "Delete";
+            deletebtn.UseVisualStyleBackColor = false;
+            // 
+            // updatebtn
+            // 
+            updatebtn.BackColor = Color.Transparent;
+            updatebtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
+            updatebtn.ForeColor = Color.Black;
+            updatebtn.Location = new Point(134, 470);
+            updatebtn.Name = "updatebtn";
+            updatebtn.Size = new Size(95, 37);
+            updatebtn.TabIndex = 31;
+            updatebtn.Text = "Update";
+            updatebtn.UseVisualStyleBackColor = false;
+            // 
+            // addbtn
+            // 
+            addbtn.BackColor = Color.Transparent;
+            addbtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
+            addbtn.ForeColor = Color.Black;
+            addbtn.Location = new Point(16, 470);
+            addbtn.Name = "addbtn";
+            addbtn.Size = new Size(95, 37);
+            addbtn.TabIndex = 17;
+            addbtn.Text = "Add";
+            addbtn.UseVisualStyleBackColor = false;
+            // 
+            // destinationcombo
+            // 
+            destinationcombo.FormattingEnabled = true;
+            destinationcombo.Items.AddRange(new object[] { "DAC", "CGP", "ZYL", "SPD" });
+            destinationcombo.Location = new Point(16, 257);
+            destinationcombo.Name = "destinationcombo";
+            destinationcombo.Size = new Size(276, 28);
+            destinationcombo.TabIndex = 30;
+            // 
+            // sourcecombo
+            // 
+            sourcecombo.FormattingEnabled = true;
+            sourcecombo.Items.AddRange(new object[] { "DAC", "CGP", "ZYL", "SPD" });
+            sourcecombo.Location = new Point(16, 172);
+            sourcecombo.Name = "sourcecombo";
+            sourcecombo.Size = new Size(276, 28);
+            sourcecombo.TabIndex = 29;
+            // 
+            // seatsField
+            // 
+            seatsField.Location = new Point(193, 427);
+            seatsField.Name = "seatsField";
+            seatsField.Size = new Size(155, 27);
+            seatsField.TabIndex = 28;
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Location = new Point(193, 390);
+            label9.Name = "label9";
+            label9.Size = new Size(81, 20);
+            label9.TabIndex = 27;
+            label9.Text = "Total Seats";
             // 
             // timePicker
             // 
@@ -179,6 +256,22 @@
             label6.Size = new Size(41, 20);
             label6.TabIndex = 22;
             label6.Text = "Date";
+            // 
+            // priceField
+            // 
+            priceField.Location = new Point(16, 427);
+            priceField.Name = "priceField";
+            priceField.Size = new Size(143, 27);
+            priceField.TabIndex = 21;
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Location = new Point(16, 390);
+            label8.Name = "label8";
+            label8.Size = new Size(41, 20);
+            label8.TabIndex = 20;
+            label8.Text = "Price";
             // 
             // label5
             // 
@@ -232,148 +325,71 @@
             label1.TabIndex = 16;
             label1.Text = "Air Ticket Management System";
             // 
-            // label8
+            // refundbtn
             // 
-            label8.AutoSize = true;
-            label8.Location = new Point(16, 390);
-            label8.Name = "label8";
-            label8.Size = new Size(41, 20);
-            label8.TabIndex = 20;
-            label8.Text = "Price";
+            refundbtn.BackColor = Color.Transparent;
+            refundbtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
+            refundbtn.ForeColor = Color.Black;
+            refundbtn.Location = new Point(12, 301);
+            refundbtn.Name = "refundbtn";
+            refundbtn.Size = new Size(218, 53);
+            refundbtn.TabIndex = 17;
+            refundbtn.Text = "Refund";
+            refundbtn.UseVisualStyleBackColor = false;
             // 
-            // priceField
+            // flightManagementbtn
             // 
-            priceField.Location = new Point(16, 427);
-            priceField.Name = "priceField";
-            priceField.Size = new Size(143, 27);
-            priceField.TabIndex = 21;
+            flightManagementbtn.BackColor = Color.Transparent;
+            flightManagementbtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
+            flightManagementbtn.ForeColor = Color.Black;
+            flightManagementbtn.Location = new Point(12, 120);
+            flightManagementbtn.Name = "flightManagementbtn";
+            flightManagementbtn.Size = new Size(218, 53);
+            flightManagementbtn.TabIndex = 10;
+            flightManagementbtn.Text = "Flight Management";
+            flightManagementbtn.UseVisualStyleBackColor = false;
+            flightManagementbtn.Click += flightManagementbtn_Click;
             // 
-            // seatsField
+            // ticketManagementbtn
             // 
-            seatsField.Location = new Point(193, 427);
-            seatsField.Name = "seatsField";
-            seatsField.Size = new Size(155, 27);
-            seatsField.TabIndex = 28;
-            // 
-            // label9
-            // 
-            label9.AutoSize = true;
-            label9.Location = new Point(193, 390);
-            label9.Name = "label9";
-            label9.Size = new Size(81, 20);
-            label9.TabIndex = 27;
-            label9.Text = "Total Seats";
-            // 
-            // sourcecombo
-            // 
-            sourcecombo.FormattingEnabled = true;
-            sourcecombo.Location = new Point(16, 172);
-            sourcecombo.Name = "sourcecombo";
-            sourcecombo.Size = new Size(276, 28);
-            sourcecombo.TabIndex = 29;
-            // 
-            // destinationcombo
-            // 
-            destinationcombo.FormattingEnabled = true;
-            destinationcombo.Location = new Point(16, 257);
-            destinationcombo.Name = "destinationcombo";
-            destinationcombo.Size = new Size(276, 28);
-            destinationcombo.TabIndex = 30;
-            // 
-            // addbtn
-            // 
-            addbtn.BackColor = Color.Transparent;
-            addbtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
-            addbtn.ForeColor = Color.Black;
-            addbtn.Location = new Point(16, 470);
-            addbtn.Name = "addbtn";
-            addbtn.Size = new Size(95, 37);
-            addbtn.TabIndex = 17;
-            addbtn.Text = "Add";
-            addbtn.UseVisualStyleBackColor = false;
-            // 
-            // updatebtn
-            // 
-            updatebtn.BackColor = Color.Transparent;
-            updatebtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
-            updatebtn.ForeColor = Color.Black;
-            updatebtn.Location = new Point(134, 470);
-            updatebtn.Name = "updatebtn";
-            updatebtn.Size = new Size(95, 37);
-            updatebtn.TabIndex = 31;
-            updatebtn.Text = "Update";
-            updatebtn.UseVisualStyleBackColor = false;
-            // 
-            // deletebtn
-            // 
-            deletebtn.BackColor = Color.Transparent;
-            deletebtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
-            deletebtn.ForeColor = Color.Black;
-            deletebtn.Location = new Point(253, 470);
-            deletebtn.Name = "deletebtn";
-            deletebtn.Size = new Size(95, 37);
-            deletebtn.TabIndex = 32;
-            deletebtn.Text = "Delete";
-            deletebtn.UseVisualStyleBackColor = false;
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.BackColor = SystemColors.Control;
-            label10.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label10.ForeColor = Color.Black;
-            label10.Location = new Point(411, 17);
-            label10.Name = "label10";
-            label10.Size = new Size(146, 38);
-            label10.TabIndex = 33;
-            label10.Text = "Flight List";
-            // 
-            // flightlistgrid
-            // 
-            flightlistgrid.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            flightlistgrid.Location = new Point(411, 76);
-            flightlistgrid.Name = "flightlistgrid";
-            flightlistgrid.RowHeadersWidth = 51;
-            flightlistgrid.Size = new Size(521, 431);
-            flightlistgrid.TabIndex = 34;
-            // 
-            // searchField
-            // 
-            searchField.Location = new Point(637, 28);
-            searchField.Name = "searchField";
-            searchField.PlaceholderText = "Search";
-            searchField.Size = new Size(295, 27);
-            searchField.TabIndex = 35;
+            ticketManagementbtn.BackColor = Color.Transparent;
+            ticketManagementbtn.Font = new Font("Calibri", 13.8F, FontStyle.Bold);
+            ticketManagementbtn.ForeColor = Color.Black;
+            ticketManagementbtn.Location = new Point(12, 179);
+            ticketManagementbtn.Name = "ticketManagementbtn";
+            ticketManagementbtn.Size = new Size(218, 53);
+            ticketManagementbtn.TabIndex = 11;
+            ticketManagementbtn.Text = "Ticket Management";
+            ticketManagementbtn.UseVisualStyleBackColor = false;
             // 
             // Admin_Dashboard
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1262, 673);
+            Controls.Add(refundbtn);
             Controls.Add(label1);
-            Controls.Add(button1);
+            Controls.Add(logoutbtn);
             Controls.Add(userManagementbtn);
             Controls.Add(promocodebtn);
             Controls.Add(ticketManagementbtn);
             Controls.Add(flightManagementbtn);
-            Controls.Add(Flight);
+            Controls.Add(flightPanel);
             Name = "Admin_Dashboard";
-            Text = " ";
-            Flight.ResumeLayout(false);
-            Flight.PerformLayout();
+            Text = " Admin Dashboard";
+            Load += Admin_Dashboard_Load;
+            flightPanel.ResumeLayout(false);
+            flightPanel.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)flightlistgrid).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
-
-        private Button flightManagementbtn;
-        private Button ticketManagementbtn;
         private Button promocodebtn;
         private Button userManagementbtn;
-        private Button button1;
-        private Panel Flight;
+        private Button logoutbtn;
+        private Panel flightPanel;
         private Label label1;
         private Label label2;
         private Label label3;
@@ -395,5 +411,8 @@
         private Button deletebtn;
         private Button updatebtn;
         private TextBox searchField;
+        private Button refundbtn;
+        private Button flightManagementbtn;
+        private Button ticketManagementbtn;
     }
 }
